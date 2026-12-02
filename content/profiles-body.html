@@ -1,0 +1,509 @@
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce">Nexuses Profiles is part of the Nexuses platform. See it on your ICP in a 30-minute demo.<a href="#cta">Book a demo</a></div>
+
+<!-- ───────── NAV ───────── -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#" aria-label="Nexuses home">
+      <span class="nlg nlg-hd" role="img" aria-label="Nexuses"></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">Product</a>
+      <a href="#inside">What you get</a>
+      <a href="#platform">Platform</a>
+      <a href="#teams">Use cases</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <a class="contact" href="#cta">Contact</a>
+      <a class="btn btn-dark btn-sm" href="#cta">Book a Demo</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ───────── HERO ───────── -->
+<section class="hero">
+  <div class="wrap">
+    <h1 class="h1">Browse the buyers who matter. <span class="accent">Extract only what you need.</span></h1>
+    <p class="lede">The data layer of the Nexuses platform. Filter verified B2B profiles by the criteria you set, select the people who fit your ICP, and extract exactly the quantity your team can work.</p>
+    <form class="demo-form" data-demo novalidate>
+      <label class="sr" for="hero-email">Work email</label>
+      <input id="hero-email" type="email" placeholder="Work email" autocomplete="email" required>
+      <button class="btn btn-dark" type="submit">Book a Demo</button>
+    </form>
+    <p class="form-msg" role="status" aria-live="polite"></p>
+    <div class="hero-trust"><span>Verified contact data</span><span>Quantity control on every extract</span><span>Native to the Nexuses platform</span></div>
+  </div>
+
+  <div class="wrap hero-stage">
+    <!-- Interactive dashboard mock. Sample data only. -->
+    <div class="win" data-tilt="7" aria-label="Nexuses Profiles search dashboard (sample data)">
+      <div class="win-bar"><i></i><i></i><i></i><span class="ttl">Nexuses Profiles · Search</span><span class="sample">Sample data</span></div>
+      <div class="mock">
+        <aside class="side">
+          <h5>Filters</h5>
+          <div class="fgroup"><label>Job title</label><div class="fchips"><span class="fc on">CFO</span><span class="fc on">VP Finance</span><span class="fc">Controller</span></div></div>
+          <div class="fgroup"><label>Seniority</label><div class="fchips"><span class="fc on">C-level</span><span class="fc">VP</span></div></div>
+          <div class="fgroup"><label>Company size</label><div class="fchips"><span class="fc on">500–5,000 employees</span></div></div>
+          <div class="fgroup"><label>Location</label><div class="fchips"><span class="fc on">MEA</span><span class="fc on">APAC</span></div></div>
+          <div class="fgroup"><label>Industry</label><div class="fchips"><span class="fc">Financial services</span><span class="fc">SaaS</span></div></div>
+          <div class="fgroup"><label>Technologies</label><div class="fchips"><span class="fc">Salesforce</span><span class="fc">Snowflake</span></div></div>
+        </aside>
+        <div class="results">
+          <div class="res-top">
+            <span class="count"><b>12,480</b> matches · <b id="sel-count">0</b> selected</span>
+            <button class="btn btn-dark btn-sm" id="extract-hero" type="button" disabled>Extract 0 credits</button>
+          </div>
+          <div class="tbl-head"><span></span><span>Name</span><span>Title</span><span class="co">Company</span><span class="loc">Location</span><span>Status</span></div>
+          <div id="rows" role="group" aria-label="Sample profiles">
+            <button type="button" class="row" role="checkbox" aria-checked="false"><span class="cb"></span><span class="who"><i class="av">P</i>Priya S.</span><span class="t">CFO</span><span class="co">Contoso Finance</span><span class="loc">Dubai</span><span class="ver">Verified</span></button>
+            <button type="button" class="row" role="checkbox" aria-checked="false"><span class="cb"></span><span class="who"><i class="av">M</i>Marcus L.</span><span class="t">VP Sales</span><span class="co">Northwind Labs</span><span class="loc">Austin</span><span class="ver">Verified</span></button>
+            <button type="button" class="row" role="checkbox" aria-checked="false"><span class="cb"></span><span class="who"><i class="av">E</i>Elena R.</span><span class="t">CTO</span><span class="co">Tailspin Systems</span><span class="loc">London</span><span class="ver">Verified</span></button>
+            <button type="button" class="row" role="checkbox" aria-checked="false"><span class="cb"></span><span class="who"><i class="av">J</i>James K.</span><span class="t">Head of IT</span><span class="co">Litware Consulting</span><span class="loc">Singapore</span><span class="ver">Verified</span></button>
+            <button type="button" class="row" role="checkbox" aria-checked="false"><span class="cb"></span><span class="who"><i class="av">A</i>Aisha M.</span><span class="t">CMO</span><span class="co">Fabrikam Cloud</span><span class="loc">Bengaluru</span><span class="ver">Verified</span></button>
+            <button type="button" class="row" role="checkbox" aria-checked="false"><span class="cb"></span><span class="who"><i class="av">N</i>Noah P.</span><span class="t">RevOps Lead</span><span class="co">Adventure Works</span><span class="loc">Toronto</span><span class="ver">Verified</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+<div class="xcells" aria-hidden="true"><i class="xc v far" style="--c:-7;--r:0;--w:2;--h:1;--d:0"></i><i class="xc  far" style="--c:-4;--r:1;--w:1;--h:1;--d:2"></i><i class="xc sel " style="--c:-2;--r:0;--w:2;--h:1;--d:1"></i><i class="xc p " style="--c:1;--r:1;--w:2;--h:1;--d:3"></i><i class="xc  far" style="--c:4;--r:0;--w:1;--h:1;--d:4"></i><i class="xc o far" style="--c:5;--r:1;--w:2;--h:1;--d:2"></i><i class="xc v far" style="--c:7;--r:0;--w:1;--h:1;--d:5"></i><i class="xc p far" style="--c:-6;--r:3;--w:1;--h:2;--d:3"></i><i class="xc  far" style="--c:-9;--r:5;--w:2;--h:1;--d:5"></i><i class="xc v far" style="--c:5;--r:5;--w:2;--h:1;--d:4"></i><i class="xc  far" style="--c:8;--r:3;--w:1;--h:2;--d:6"></i><i class="xc o far" style="--c:-5;--r:8;--w:2;--h:1;--d:6"></i><i class="xc p far" style="--c:7;--r:9;--w:1;--h:1;--d:7"></i></div>
+</section>
+
+<!-- ───────── LOGOS ───────── -->
+<section class="logos" aria-label="Customers">
+  <div class="wrap">
+    <p>Trusted by ambitious companies growing with Nexuses, from listed enterprises to AI scale-ups.</p>
+    <!-- CONFIRM: swap text placeholders for official client SVG logos -->
+    <div class="logo-row">
+      <span class="lg">Aisera</span>
+      <span class="lg wide">RSM</span>
+      <span class="lg serif">Andersen</span>
+      <span class="lg">Forvis Mazars</span>
+      <span class="lg">Crayon</span>
+      <span class="lg wide">Datamatics</span>
+      <span class="lg">6clicks</span>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PROBLEM ───────── -->
+<section class="section" id="problem">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">The problem</span>
+      <h2 class="h2">Pipeline stalls when your data is <span class="accent">a&nbsp;patchwork.</span></h2>
+      <p class="lede">Stale CRM exports, scraped spreadsheets and five enrichment tools make reps chase the wrong people. Nexuses Profiles replaces the scramble with one place to browse verified profiles, apply your criteria and extract clean lists at the volume you need.</p>
+    </div>
+
+    <div class="hub-panel">
+      <svg class="hub-svg" viewBox="0 0 1400 360" role="img" aria-label="Four scattered data sources (stale CRM exports, scraped spreadsheets, enrichment tools, manual research) feed one Nexuses workspace, which outputs verified profiles, your criteria, clean lists and booked meetings">
+        <defs>
+          <radialGradient id="cg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F4276D" stop-opacity=".32"/><stop offset="1" stop-color="#F4276D" stop-opacity="0"/></radialGradient>
+          <linearGradient id="bx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4276D"/><stop offset=".5" stop-color="#B44AD4"/><stop offset="1" stop-color="#F06A2A"/></linearGradient>
+          <linearGradient id="mk" x1="0" y1="0" x2="44" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#F4276D"/><stop offset=".5" stop-color="#B44AD4"/><stop offset="1" stop-color="#F06A2A"/></linearGradient>
+          <linearGradient id="gr1" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1110" y2="0"><stop stop-color="#F4276D"/><stop offset="1" stop-color="#F06A2A"/></linearGradient>
+          <linearGradient id="gr2" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1110" y2="0"><stop stop-color="#c93a9c"/><stop offset="1" stop-color="#F4276D"/></linearGradient>
+          <linearGradient id="gr3" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1110" y2="0"><stop stop-color="#a244c8"/><stop offset="1" stop-color="#d0399c"/></linearGradient>
+          <linearGradient id="gr4" gradientUnits="userSpaceOnUse" x1="800" y1="0" x2="1110" y2="0"><stop stop-color="#F4276D"/><stop offset="1" stop-color="#F06A2A"/></linearGradient>
+          <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+
+        <ellipse cx="700" cy="180" rx="340" ry="190" fill="url(#cg)"/>
+
+        <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="0.1 6.5"><path id="l1" d="M310 81 C 440 81, 480 165, 600 165"/><path id="l2" d="M310 147 C 440 147, 480 175, 600 175"/><path id="l3" d="M310 213 C 440 213, 480 185, 600 185"/><path id="l4" d="M310 279 C 440 279, 480 195, 600 195"/></g>
+        <g fill="none" stroke-width="1.7" stroke-linecap="round"><path id="r1" d="M800 165 C 930 165, 980 81, 1110 81" stroke="url(#gr1)"/><path id="r2" d="M800 175 C 930 175, 980 147, 1110 147" stroke="url(#gr2)"/><path id="r3" d="M800 185 C 930 185, 980 213, 1110 213" stroke="url(#gr3)"/><path id="r4" d="M800 195 C 930 195, 980 279, 1110 279" stroke="url(#gr4)"/></g>
+        <circle r="3" fill="#fff"><animateMotion dur="4.2s" begin="-0.0s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle><circle r="3" fill="#fff"><animateMotion dur="4.2s" begin="-1.05s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle><circle r="3" fill="#fff"><animateMotion dur="4.2s" begin="-2.1s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle><circle r="3" fill="#fff"><animateMotion dur="4.2s" begin="-3.1500000000000004s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
+        <circle r="3.6" fill="#F06A2A" filter="url(#glow)"><animateMotion dur="3.6s" begin="-0.0s" repeatCount="indefinite"><mpath href="#r1"/></animateMotion></circle><circle r="3.6" fill="#F4276D" filter="url(#glow)"><animateMotion dur="3.6s" begin="-0.9s" repeatCount="indefinite"><mpath href="#r2"/></animateMotion></circle><circle r="3.6" fill="#c04bd0" filter="url(#glow)"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite"><mpath href="#r3"/></animateMotion></circle><circle r="3.6" fill="#F06A2A" filter="url(#glow)"><animateMotion dur="3.6s" begin="-2.7s" repeatCount="indefinite"><mpath href="#r4"/></animateMotion></circle>
+
+      <g><rect x="40" y="58" width="270" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(58 73)" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2.5" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M2 10h12M6.5 6.5v7"/></g>
+        <text x="92" y="87" font-size="16" font-weight="500" fill="#fff">CRM exports</text>
+        <rect x="242" y="70" width="56" height="22" rx="11" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/>
+        <text x="270" y="85" font-size="10" letter-spacing=".9" text-anchor="middle" fill="rgba(255,255,255,.6)" font-weight="500">LIST A</text></g>
+      <g><rect x="40" y="124" width="270" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(58 139)" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 1.5H4a1.5 1.5 0 0 0-1.5 1.5v10A1.5 1.5 0 0 0 4 14.5h8a1.5 1.5 0 0 0 1.5-1.5V5.5z"/><path d="M9.5 1.5v4h4M5.5 9h5M5.5 11.5h5"/></g>
+        <text x="92" y="153" font-size="16" font-weight="500" fill="#fff">Scraped sheets</text>
+        <rect x="242" y="136" width="56" height="22" rx="11" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/>
+        <text x="270" y="151" font-size="10" letter-spacing=".9" text-anchor="middle" fill="rgba(255,255,255,.6)" font-weight="500">LIST B</text></g>
+      <g><rect x="40" y="190" width="270" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(58 205)" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 1.5v3.5M10.5 1.5v3.5M3.5 5h9v2.5a4.5 4.5 0 0 1-9 0z"/><path d="M8 12v2.5"/></g>
+        <text x="92" y="219" font-size="16" font-weight="500" fill="#fff">Enrichment tools</text>
+        <rect x="242" y="202" width="56" height="22" rx="11" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/>
+        <text x="270" y="217" font-size="10" letter-spacing=".9" text-anchor="middle" fill="rgba(255,255,255,.6)" font-weight="500">LIST C</text></g>
+      <g><rect x="40" y="256" width="270" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(58 271)" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></g>
+        <text x="92" y="285" font-size="16" font-weight="500" fill="#fff">Manual research</text>
+        <rect x="242" y="268" width="56" height="22" rx="11" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.18)"/>
+        <text x="270" y="283" font-size="10" letter-spacing=".9" text-anchor="middle" fill="rgba(255,255,255,.6)" font-weight="500">LIST D</text></g>
+
+        <!-- centre core -->
+        <rect x="600" y="80" width="200" height="200" rx="28" fill="#16141F" stroke="url(#bx)" stroke-width="2"/>
+        <image href="/profiles/logo-inline.png" x="620" y="136" width="160" height="22.2" preserveAspectRatio="xMidYMid meet"/>
+        <text x="700" y="208" font-size="14" text-anchor="middle" fill="#fff" opacity=".9">One searchable workspace</text>
+
+      <g><rect x="1110" y="58" width="250" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(1128 73)" fill="none" stroke="#F06A2A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.5 13.5 3.5v4c0 3.3-2.3 5.6-5.5 7-3.2-1.4-5.5-3.7-5.5-7v-4z"/><path d="m5.6 8 1.8 1.8 3.2-3.4"/></g>
+        <text x="1162" y="87" font-size="16" font-weight="500" fill="#fff">Verified profiles</text></g>
+      <g><rect x="1110" y="124" width="250" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(1128 139)" fill="none" stroke="#F4276D" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h12M2 8h12M2 12h12"/><circle cx="10" cy="4" r="1.7" fill="#110b2b"/><circle cx="5.5" cy="8" r="1.7" fill="#110b2b"/><circle cx="11" cy="12" r="1.7" fill="#110b2b"/></g>
+        <text x="1162" y="153" font-size="16" font-weight="500" fill="#fff">Your criteria</text></g>
+      <g><rect x="1110" y="190" width="250" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(1128 205)" fill="none" stroke="#c04bd0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h7.5M6.5 8h7.5M6.5 12h7.5"/><circle cx="2.8" cy="4" r=".6" fill="currentColor"/><circle cx="2.8" cy="8" r=".6" fill="currentColor"/><circle cx="2.8" cy="12" r=".6" fill="currentColor"/></g>
+        <text x="1162" y="219" font-size="16" font-weight="500" fill="#fff">Clean lists</text></g>
+      <g><rect x="1110" y="256" width="250" height="46" rx="10" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.1)"/>
+        <g transform="translate(1128 271)" fill="none" stroke="#F06A2A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 7h12M5.5 1.5v3M10.5 1.5v3"/><path d="m6 10.6 1.4 1.4L10 9.4"/></g>
+        <text x="1162" y="285" font-size="16" font-weight="500" fill="#fff">Booked meetings</text></g>
+      </svg>
+
+      <!-- mobile version of the same diagram -->
+      <div class="hub-m">
+        <ul class="hm-list"><li>CRM exports <em>List A</em></li><li>Scraped sheets <em>List B</em></li><li>Enrichment tools <em>List C</em></li><li>Manual research <em>List D</em></li></ul>
+        <div class="hm-core"><b><span class="nlg nlg-hl" role="img" aria-label="Nexuses" style="height:30px"></span></b><span>One searchable workspace</span></div>
+        <ul class="hm-list out"><li>Verified profiles</li><li>Your criteria</li><li>Clean lists</li><li>Booked meetings</li></ul>
+      </div>
+    </div>
+
+    <div class="trio">
+      <article class="glass"><span class="before"><s>Scattered lists</s></span><h4>One searchable workspace</h4><p>Search titles, companies, locations and signals in one place instead of across five tabs.</p></article>
+      <article class="glass"><span class="before"><s>Overbroad filters</s></span><h4>Criteria you control</h4><p>Define who counts as a fit, then see precisely the profiles that match, nothing more.</p></article>
+      <article class="glass"><span class="before"><s>Over-buying data</s></span><h4>Extract only what you need</h4><p>Pull the exact quantity for this campaign, so you never pay for contacts you will not work.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── HOW IT WORKS ───────── -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">How it works</span>
+      <h2 class="h2">Browse. Select. <span class="accent">Extract.</span></h2>
+      <p class="lede">A familiar prospecting motion, built into the Nexuses platform and owned by Nexuses. Simple enough for a new SDR, precise enough for RevOps.</p>
+    </div>
+
+    <div class="steps">
+      <div class="steps-nav" role="tablist" aria-label="Steps" data-tabs="steps">
+        <button class="tab" role="tab" id="t-browse" data-bg="light" aria-controls="p-browse" aria-selected="true"><span class="n">1</span><b>Browse</b><span class="d">Search millions of contacts and accounts. See titles, companies, locations and signals in one workspace.</span></button>
+        <button class="tab" role="tab" id="t-select" data-bg="gradient" aria-controls="p-select" aria-selected="false" tabindex="-1"><span class="n">2</span><b>Select</b><span class="d">Tick the profiles that match your ICP. Build precise lists without exporting noise first.</span></button>
+        <button class="tab" role="tab" id="t-extract" data-bg="dark" aria-controls="p-extract" aria-selected="false" tabindex="-1"><span class="n">3</span><b>Extract</b><span class="d">Pull only the selected profiles, with the fields you choose, into the place your team works.</span></button>
+          </div>
+
+      <div class="stage" data-bg="light">
+        <span class="bg bg-light" aria-hidden="true"></span><span class="bg bg-gradient" aria-hidden="true"></span><span class="bg bg-dark" aria-hidden="true"></span>
+        <div class="win" data-tilt="4">
+          <div class="win-bar"><i></i><i></i><i></i><span class="ttl">Nexuses Profiles</span><span class="sample">Sample data</span></div>
+
+          <div class="panel" id="p-browse" role="tabpanel" aria-labelledby="t-browse">
+            <div class="pad">
+              <div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>CFO or VP Finance · 500–5,000 employees · MEA + APAC</div>
+              <div class="rlist">
+                <div class="rcard"><i class="av">P</i><div><b>Priya S.</b><small>Chief Financial Officer · Contoso Finance</small></div><span class="ver">Verified</span></div>
+                <div class="rcard"><i class="av">R</i><div><b>Rahul T.</b><small>VP Finance · Helio Payments</small></div><span class="ver">Verified</span></div>
+                <div class="rcard"><i class="av">L</i><div><b>Layla H.</b><small>Group CFO · Orbit Logistics</small></div><span class="ver">Verified</span></div>
+                <div class="rcard"><i class="av">K</i><div><b>Kenji O.</b><small>Finance Director · Mizu Energy</small></div><span class="ver">Verified</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" id="p-select" role="tabpanel" aria-labelledby="t-select" hidden>
+            <div class="pad">
+              <div class="selbar"><span><b id="s2-count">3</b> of 4 selected</span><span>Nothing extracted yet</span></div>
+              <div class="rlist" id="s2-list">
+                <button type="button" class="row" role="checkbox" aria-checked="true" style="border:1px solid var(--line);border-radius:8px;grid-template-columns:28px 1fr auto;height:60px"><span class="cb"></span><span class="who"><i class="av">P</i><span>Priya S.<br><small style="font-weight:400;color:var(--muted)">CFO · Contoso Finance</small></span></span><span class="ver">Verified</span></button>
+                <button type="button" class="row" role="checkbox" aria-checked="true" style="border:1px solid var(--line);border-radius:8px;grid-template-columns:28px 1fr auto;height:60px"><span class="cb"></span><span class="who"><i class="av">R</i><span>Rahul T.<br><small style="font-weight:400;color:var(--muted)">VP Finance · Helio Payments</small></span></span><span class="ver">Verified</span></button>
+                <button type="button" class="row" role="checkbox" aria-checked="false" style="border:1px solid var(--line);border-radius:8px;grid-template-columns:28px 1fr auto;height:60px"><span class="cb"></span><span class="who"><i class="av">L</i><span>Layla H.<br><small style="font-weight:400;color:var(--muted)">Group CFO · Orbit Logistics</small></span></span><span class="ver">Verified</span></button>
+                <button type="button" class="row" role="checkbox" aria-checked="true" style="border:1px solid var(--line);border-radius:8px;grid-template-columns:28px 1fr auto;height:60px"><span class="cb"></span><span class="who"><i class="av">K</i><span>Kenji O.<br><small style="font-weight:400;color:var(--muted)">Finance Director · Mizu Energy</small></span></span><span class="ver">Verified</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" id="p-extract" role="tabpanel" aria-labelledby="t-extract" hidden>
+            <div class="pad">
+              <div class="lbl">Fields to extract</div>
+              <div class="xfields"><span class="fc on">Name</span><span class="fc on">Title</span><span class="fc on">Verified work email</span><span class="fc on">Direct dial</span><span class="fc on">Company</span><span class="fc">Firmographics</span><span class="fc">Tech stack</span></div>
+              <div class="lbl">Send to</div>
+              <div class="xdest" style="margin-top:8px">
+                <label><input type="radio" name="dest" checked> Download as CSV</label>
+                <label><input type="radio" name="dest"> Sync to your CRM</label>
+                <label><input type="radio" name="dest"> Send to Nexuses AI Outreach</label>
+              </div>
+              <div class="xsum"><span>3 profiles · <b>3 credits</b></span><button class="btn btn-dark btn-sm" id="do-extract" type="button">Extract 3 profiles</button></div>
+              <div class="xdone" id="xdone" role="status"><span>Extracted. 3 profiles are ready in your destination.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── ICP BUILDER ───────── -->
+<section class="section" id="icp">
+  <div class="wrap">
+    <div class="icpframe">
+      <div class="tiles" aria-hidden="true"><i style="left:94%;top:5%"></i><i style="left:91%;top:11%"></i><i style="left:96%;top:17%"></i><i style="left:93%;top:30%"></i><i style="left:97%;top:42%"></i><i style="left:94%;top:52%"></i><i style="left:92%;top:64%"></i><i style="left:96%;top:75%"></i><i style="left:88%;top:88%"></i><i style="left:94%;top:92%"></i><i style="left:70%;top:93%"></i><i style="left:62%;top:95%"></i><i style="left:52%;top:91%"></i><i style="left:44%;top:94%"></i><i style="left:33%;top:96%"></i><i style="left:22%;top:92%"></i><i style="left:12%;top:95%"></i><i style="left:2%;top:86%"></i><i style="left:1%;top:60%"></i><i style="left:1%;top:30%"></i><i style="left:2%;top:8%"></i></div>
+      <div class="icp">
+        <div class="icpl">
+          <span class="pilltag"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18l-7 8.500V20l-4-2v-4.500z"/></svg>Criteria and quantity</span>
+          <h2 class="h2">Filter by the criteria that define your ICP. <span class="accent">Pull the volume you need.</span></h2>
+          <p class="lede">Narrow from broad coverage to the exact slice of buyers your team can work this week, then extract that slice and not the whole database.</p>
+          <div class="crit"><div class="crit-row"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg><div><b>Role and seniority</b><span>C-level, VP, Director, Manager, or custom title keywords. Include the titles you want and exclude the ones you don't.</span></div></div><div class="crit-row"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v6h3a2 2 0 0 1 2 2v8zM7.5 7h2v2h-2zm0 4h2v2h-2zm0 4h2v2h-2zM12 7h1v2h-1zm0 4h1v2h-1z" fill-rule="evenodd"/></svg><div><b>Company and size</b><span>Industry, employee band, revenue range and tech stack, so the account fits before the person does.</span></div></div><div class="crit-row"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500 2.5 2.5 0 0 1 12 11.500z" fill-rule="evenodd"/></svg><div><b>Geography</b><span>Country, region and metro, aligned to the markets your sellers actually cover.</span></div></div><div class="crit-row"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M14 2.200V10h7.800A9 9 0 0 0 14 2.200z"/></svg><div><b>Quantity control</b><span>Set a cap per list or campaign so you never over-buy credits. You extract the profiles you select, and no more.</span></div></div></div>
+        </div>
+        <div class="builder" id="builder" data-tilt="0">
+          <div class="lcard lc1"><span class="tag">List builder</span><h4>Q1 finance decision-makers</h4><div class="bgroup"><span>Seniority</span><button class="chipbtn" aria-pressed="true" data-g="sen" data-w=".18">C-level</button><button class="chipbtn" aria-pressed="true" data-g="sen" data-w=".22">VP</button><button class="chipbtn" aria-pressed="true" data-g="sen" data-w=".30">Director</button><button class="chipbtn" aria-pressed="false" data-g="sen" data-w=".45">Manager</button></div></div>
+          <div class="lcard lc2"><div class="bgroup"><span>Region</span><button class="chipbtn" aria-pressed="true" data-g="reg" data-w=".22">MEA</button><button class="chipbtn" aria-pressed="true" data-g="reg" data-w=".28">APAC</button><button class="chipbtn" aria-pressed="false" data-g="reg" data-w=".30">Europe</button><button class="chipbtn" aria-pressed="false" data-g="reg" data-w=".34">North America</button></div></div>
+          <div class="lcard lc3"><div class="bgroup"><span>Company size</span><button class="chipbtn" aria-pressed="false" data-g="siz" data-w=".35">50–500</button><button class="chipbtn" aria-pressed="true" data-g="siz" data-w=".40">500–5,000</button><button class="chipbtn" aria-pressed="false" data-g="siz" data-w=".25">5,000+</button></div></div>
+          <div class="lcard lc4">
+            <div class="matches"><div><small>Matching profiles</small><div class="big" id="b-matches">18,420</div></div><small style="text-align:right">Extracting<br><b id="b-extract" style="font-weight:500;color:var(--navy)">1,000</b></small></div>
+            <div class="bar" aria-hidden="true"><i id="b-bar"></i></div>
+            <label class="cap"><span>Quantity cap</span><input type="range" id="b-cap" min="100" max="5000" step="100" value="1000" aria-label="Quantity cap"><output id="b-cap-out">1,000</output></label>
+            <div class="bnote" id="b-note">Sample data. Numbers are illustrative.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── INSIDE EVERY PROFILE ───────── -->
+<section class="section dark glow on-dark" id="inside">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">What you get</span>
+      <h2 class="h2">Everything you need to turn criteria <span class="accent">into pipeline.</span></h2>
+      <p class="lede">Built for revenue teams who measure meetings and revenue, not vanity activity. Pick a capability to see where it lives on a profile.</p>
+    </div>
+
+    <div class="inside">
+      <div class="frows" id="frows">
+        <button class="frow" aria-pressed="true" data-hl="contact"><b>Verified contact data</b><span>Work emails and direct dials refreshed continuously, so outreach lands where it should. Each field shows when it was last verified.</span></button>
+        <button class="frow" aria-pressed="false" data-hl="company"><b>Company intelligence</b><span>Firmographics, tech signals and hiring cues beside every profile, so you have context before the first touch.</span></button>
+        <button class="frow" aria-pressed="false" data-hl="list"><b>Precision list building</b><span>Save searches, clone winning lists and hand reps only the accounts they can cover.</span></button>
+        <button class="frow" aria-pressed="false" data-hl="export"><b>Enrichment and export</b><span>Push clean lists to your CRM or Nexuses AI Outreach without leaving the platform.</span></button>
+      </div>
+
+      <!-- CONFIRM: confidence, last-verified date and masked-until-extract dial must exist in the product -->
+      <div class="rec" data-tilt="4" aria-label="Sample profile record">
+        <div class="rec-top"><i class="av">P</i><div><b>Priya S.</b><small>Chief Financial Officer · Contoso Finance · Dubai</small></div><span class="ver">Verified</span></div>
+        <div class="rg hl" data-g="contact"><dl>
+          <dt>Work email</dt><dd>priya.s@contoso-finance.example <span class="pill ok">High confidence</span></dd>
+          <dt>Direct dial</dt><dd><span class="mask">+971 •• ••• 4821</span> <span class="pill">Revealed on extract</span></dd>
+          <dt>Last verified</dt><dd>Nov 2026</dd>
+        </dl></div>
+        <div class="rg" data-g="company"><dl>
+          <dt>Company</dt><dd>1,200 employees · Financial services</dd>
+          <dt>Tech stack</dt><dd><span class="pill">Salesforce</span><span class="pill">Snowflake</span><span class="pill">Workday</span></dd>
+          <dt>Signals</dt><dd><span class="pill v">Hiring 3 finance roles</span></dd>
+        </dl></div>
+        <div class="rg" data-g="list"><dl>
+          <dt>Lists</dt><dd><span class="pill v">Q1 finance decision-makers</span><span class="pill">MEA enterprise</span></dd>
+          <dt>Saved search</dt><dd>CFO or VP Finance · 500–5,000</dd>
+        </dl></div>
+        <div class="rg" data-g="export"><dl>
+          <dt>Send to</dt><dd><span class="pill">CSV</span><span class="pill">Your CRM</span><span class="pill v">Nexuses AI Outreach</span></dd>
+        </dl></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PLATFORM ───────── -->
+<section class="section" id="platform">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Built by Nexuses</span>
+      <h2 class="h2">For teams already growing <span class="accent">with us.</span></h2>
+      <p class="lede">Profiles sits inside the same Nexuses platform that powers Intent Data, AI Outreach and AI Caller, so your data handoff is native and not another integration project.</p>
+    </div>
+
+    <div class="road" aria-label="From profile to booked meeting">
+    <svg class="road-svg" viewBox="0 0 1200 540" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+        <stop offset="0" stop-color="#830A9D" stop-opacity="0"/><stop offset=".13" stop-color="#830A9D"/><stop offset=".4" stop-color="#B44AD4"/><stop offset=".62" stop-color="#F4276D"/><stop offset=".85" stop-color="#F06A2A"/><stop offset="1" stop-color="#F06A2A" stop-opacity="0"/>
+      </linearGradient></defs>
+      <path d="M0 398 C 90 398, 90 380, 180 380 C 310 380, 310 320, 440 320 C 580 320, 580 230, 720 230 C 850 230, 850 160, 980 160 C 1090 160, 1090 125, 1200 125" fill="none" stroke="url(#rg)" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <ol class="steps-road">
+      <li class="rs here up" style="--x:15.0%;--y:70.37%">
+        <span class="pent"><svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,9 55,26 46.5,53 17.5,53 9,26" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/></svg><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.2a3.2 3.2 0 0 1 0 5.6M18 14c2 .6 3.5 2.4 3.5 5"/></svg></span>
+        <div class="rs-txt"><h4>Profiles</h4><p>Browse, select and extract the right buyers.</p><span class="tag">You are here</span></div>
+      </li>
+      <li class="rs down" style="--x:36.67%;--y:59.26%">
+        <span class="pent"><svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,9 55,26 46.5,53 17.5,53 9,26" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/></svg><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3.5l2.5-6 4 12 2.5-6H21"/></svg></span>
+        <div class="rs-txt"><h4>Intent Data</h4><p>See which of those accounts are in market now.</p><span class="tag">Next</span></div>
+      </li>
+      <li class="rs up" style="--x:60.0%;--y:42.59%">
+        <span class="pent"><svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,9 55,26 46.5,53 17.5,53 9,26" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/></svg><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14"/><path d="M21 3 14.5 21l-3.5-7-7-3.5z"/></svg></span>
+        <div class="rs-txt"><h4>AI Outreach</h4><p>Reach them with a message built for their role.</p><span class="tag">Then</span></div>
+      </li>
+      <li class="rs down" style="--x:81.67%;--y:29.63%">
+        <span class="pent"><svg class="shape" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,9 55,26 46.5,53 17.5,53 9,26" fill="#fff" stroke="#fff" stroke-width="9" stroke-linejoin="round"/></svg><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+        <div class="rs-txt"><h4>AI Caller</h4><p>Turn replies into booked conversations.</p><span class="tag">Finally</span></div>
+      </li>
+    </ol>
+  </div>
+
+    <div class="benefits">
+      <article class="bcard c1"><div><h4>Faster list builds</h4><p>Replace multi-tool enrichment with one browse, select and extract loop.</p></div><span class="big">One loop, not five tools</span></article>
+      <article class="bcard c2"><div><h4>Cleaner outreach</h4><p>Ship only ICP-fit contacts into Nexuses AI Outreach and your CRM.</p></div><span class="big">Fewer bad-fit sends</span></article>
+      <article class="bcard c3"><div><h4>Credits that stretch</h4><p>Pay for the slice you actually use, and not databases you will never open.</p></div><span class="big">Extract only what you select</span></article>
+    </div>
+
+    <div class="compare" role="table" aria-label="Standalone data tool compared with Nexuses Profiles">
+      <div class="crow h" role="row"><div role="columnheader">Area</div><div role="columnheader">Typical standalone tool</div><div role="columnheader">Nexuses Profiles</div></div>
+      <div class="crow" role="row"><div role="cell"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span><b>Where the data lives</b></div><div role="cell">A separate database you log into</div><div role="cell"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Inside the Nexuses platform, next to outreach and calling</span></div></div>
+      <div class="crow" role="row"><div role="cell"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><b>How much you take</b></div><div role="cell">Bulk exports, then filter in a spreadsheet</div><div role="cell"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Select first, then extract only that quantity</span></div></div>
+      <div class="crow" role="row"><div role="cell"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span><b>What happens next</b></div><div role="cell">Export, then stitch tools together</div><div role="cell"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>Send straight to AI Outreach, AI Caller or your CRM</span></div></div>
+      <div class="crow" role="row"><div role="cell"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14.4c2 .7 3.5 2.5 3.5 5.6"/></svg></span><b>Who helps you win</b></div><div role="cell">Help docs and a ticket queue</div><div role="cell"><span class="ck"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>A growth team accountable from first list to booked meeting</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PROOF ───────── -->
+<section class="section tint" id="proof">
+  <div class="wrap">
+    <div class="head center">
+      <span class="eyebrow">Proof</span>
+      <h2 class="h2">Numbers a revenue team <span class="accent">can check.</span></h2>
+      <p class="lede">Reach, freshness and control, stated plainly so your sellers and your legal team can see what sits behind every list.</p>
+    </div>
+    <!-- CONFIRM: replace the three placeholder tiles with real, publishable figures -->
+    <div class="stats">
+      <div class="stat"><b>63+</b><span>ambitious companies growing with Nexuses</span></div>
+      <div class="stat ph"><b>00M+</b><span>verified profiles in the workspace</span><em>Add figure</em></div>
+      <div class="stat ph"><b>00</b><span>countries and regions covered</span><em>Add figure</em></div>
+      <div class="stat ph"><b>00 days</b><span>refresh cycle for contact details</span><em>Add figure</em></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>3</b><span>steps from search to a clean list</span></div>
+      <div class="stat"><b>30 min</b><span>to a live demo list built on your ICP</span></div>
+      <div class="stat"><b>4</b><span>team types served, from sales to agencies</span></div>
+      <div class="stat"><b>0</b><span>credits spent on contacts you did not select</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PROMISE ───────── -->
+<section class="promise" aria-label="The Nexuses promise">
+  <div class="wrap">
+    <blockquote class="pq" id="pq"><p>“We don’t count clicks, posts or dials. We count the meetings on your sellers’ calendars — and the revenue they become.”</p></blockquote>
+    <div class="pq-by">
+      <span class="logo" aria-label="Nexuses">
+        <span class="nlg nlg-hd" role="img" aria-label="Nexuses"></span>
+      </span>
+      <small>The Nexuses promise</small>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── TRUST ───────── -->
+<section class="section" id="trust" style="padding-bottom:96px">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Data you can defend</span>
+      <h2 class="h2">Know where it came from, <span class="accent">and when it was checked.</span></h2>
+      <p class="lede">Verification and sourcing are the product, not a footnote. Your sellers see how fresh a record is, and your legal team can see how it was handled.</p>
+    </div>
+    <!-- CONFIRM every card below against actual data practices and certifications before publishing -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F06A2A"/><stop offset=".5" stop-color="#F4276D"/><stop offset="1" stop-color="#830A9D"/></linearGradient></defs></svg>
+    <div class="trust-grid">
+      <article class="tcard"><div class="ti"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 8 48 14v16c0 12-8 20-18 25C20 50 12 42 12 30V14z"/><path d="m21 30 6 6 12-12"/><path d="m52 9 3-5M56 15l5-2M57 22h5"/></svg></div><div><h4>Verified, not<br>just collected</h4><p>Emails and direct dials are checked before they reach a list, and each profile carries its last-verified date.</p><a class="tmore" href="#faq">Read more</a></div></article>
+      <article class="tcard"><div class="ti"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 32A20 20 0 0 1 48 18M48 18l1-10M48 18l-10 1"/><path d="M52 32A20 20 0 0 1 16 46M16 46l-1 10M16 46l10-1"/><circle cx="32" cy="32" r="10"/><path d="M32 26v6l5 3"/></svg></div><div><h4>Refreshed<br>continuously</h4><p>Contact details are re-checked on a rolling basis, so people who changed roles drop out of your lists.</p><a class="tmore" href="#faq">Read more</a></div></article>
+      <article class="tcard"><div class="ti"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="28" cy="30" r="20"/><path d="M8 30h40M28 10c-10 8-10 32 0 40 10-8 10-32 0-40M12 20c10 4 22 4 32 0M12 40c10-4 22-4 32 0"/><rect x="40" y="40" width="20" height="16" rx="3" style="fill:#f3f2f0"/><path d="M44 40v-5a6 6 0 0 1 12 0v5M50 47v3"/></svg></div><div><h4>Built around<br>regional privacy rules</h4><p>Sourcing and handling respect the regions your team sells into, with opt-outs honoured.</p><a class="tmore" href="#faq">Read more</a></div></article>
+      <article class="tcard"><div class="ti"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="10" width="48" height="44" rx="8"/><path d="M16 22h10M38 22h10M16 32h24M48 32h0M16 42h4M28 42h20"/><circle cx="32" cy="22" r="4"/><circle cx="44" cy="32" r="4"/><circle cx="24" cy="42" r="4"/></svg></div><div><h4>You hold the pen<br>on volume</h4><p>Quantity caps and per-list credits keep spend and data exposure to what your team actually needs.</p><a class="tmore" href="#faq">Read more</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── USE CASES ───────── -->
+<section class="section tint" id="teams">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Use cases</span>
+      <h2 class="h2">Built for how modern B2B teams <span class="accent">grow.</span></h2>
+      <p class="lede">The same workspace, tuned to the job your team is doing this quarter.</p>
+    </div>
+
+    <div class="ptabs" role="tablist" aria-label="Teams" data-tabs="personas">
+      <button class="ptab" role="tab" id="pt1" aria-controls="pp1" aria-selected="true">Sales teams</button>
+      <button class="ptab" role="tab" id="pt2" aria-controls="pp2" aria-selected="false" tabindex="-1">RevOps</button>
+      <button class="ptab" role="tab" id="pt3" aria-controls="pp3" aria-selected="false" tabindex="-1">Marketing and ABM</button>
+      <button class="ptab" role="tab" id="pt4" aria-controls="pp4" aria-selected="false" tabindex="-1">Agencies</button>
+    </div>
+
+    <div class="ppanel" id="pp1" role="tabpanel" aria-labelledby="pt1">
+      <div><h3 class="h3">Start every week with a list worth calling.</h3><p>Reps stop researching and start talking to the right people.</p>
+        <ul class="dots"><li>Build a territory list in minutes, by title, size and region</li><li>See verified contact details before you dial or send</li><li>Hand the list straight to AI Outreach or your CRM</li></ul>
+        <a class="link-arrow" href="#cta">See it on your territory</a></div>
+      <div class="recipe"><small>Sample list</small><h4>Mid-market CFOs in MEA</h4><div class="fchips" style="margin-bottom:14px"><span class="fc">CFO</span><span class="fc">500–5,000 employees</span><span class="fc">MEA</span></div><div class="line"><span>Matching profiles</span><b>2,140</b></div><div class="line"><span>Extract this week</span><b>300</b></div></div>
+    </div>
+    <div class="ppanel" id="pp2" role="tabpanel" aria-labelledby="pt2" hidden>
+      <div><h3 class="h3">One source of truth for who is in scope.</h3><p>Keep the ICP definition in one place and stop reconciling five exports.</p>
+        <ul class="dots"><li>Save and clone searches so winning lists repeat</li><li>Cap quantity per campaign to control credit spend</li><li>Sync clean records to your CRM without manual cleanup</li></ul>
+        <a class="link-arrow" href="#cta">Walk through the controls</a></div>
+      <div class="recipe"><small>Sample rule</small><h4>Enterprise finance ICP</h4><div class="fchips" style="margin-bottom:14px"><span class="fc">Director and above</span><span class="fc">5,000+ employees</span><span class="fc">Salesforce</span></div><div class="line"><span>Cap per campaign</span><b>500</b></div><div class="line"><span>Destination</span><b>CRM</b></div></div>
+    </div>
+    <div class="ppanel" id="pp3" role="tabpanel" aria-labelledby="pt3" hidden>
+      <div><h3 class="h3">Reach whole buying groups, not single names.</h3><p>Match the accounts first, then pick the roles that decide.</p>
+        <ul class="dots"><li>Filter accounts by industry, size and tech stack</li><li>Pick multiple roles per account for account-based plays</li><li>Pair with Intent Data to time the outreach</li></ul>
+        <a class="link-arrow" href="#cta">Plan an ABM list</a></div>
+      <div class="recipe"><small>Sample account list</small><h4>SaaS accounts on Snowflake</h4><div class="fchips" style="margin-bottom:14px"><span class="fc">SaaS</span><span class="fc">Snowflake</span><span class="fc">VP Data, CFO, CRO</span></div><div class="line"><span>Accounts</span><b>420</b></div><div class="line"><span>Roles per account</span><b>3</b></div></div>
+    </div>
+    <div class="ppanel" id="pp4" role="tabpanel" aria-labelledby="pt4" hidden>
+      <div><h3 class="h3">Run client lists without buying a database.</h3><p>Build a separate list per client and extract only what each campaign needs.</p>
+        <ul class="dots"><li>Keep each client's criteria and lists apart</li><li>Extract to the quantity the client has approved</li><li>Hand over clean, verified files that are ready to use</li></ul>
+        <a class="link-arrow" href="#cta">Talk about agency use</a></div>
+      <div class="recipe"><small>Sample client list</small><h4>Client A: HR tech launch</h4><div class="fchips" style="margin-bottom:14px"><span class="fc">CHRO</span><span class="fc">1,000+ employees</span><span class="fc">UK and UAE</span></div><div class="line"><span>Approved quantity</span><b>750</b></div><div class="line"><span>Delivery</span><b>CSV</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── FAQ ───────── -->
+<section class="section faq-sec" id="faq">
+  <div class="wrap faq">
+    <div class="head">
+      <h2 class="h2">Quick answers</h2>
+      <p class="lede">The essentials, in under a minute.</p>
+      <a class="ask" href="#cta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="1.8"/><path d="m2 4 6 4.6L14 4"/></svg>Ask us anything</a>
+    </div>
+    <div class="faq-list">
+      <details><summary>What is Nexuses Profiles?</summary><div class="a">A searchable workspace of verified B2B profiles inside the Nexuses platform. Filter by your ICP, select the people who fit, and extract only those.</div></details>
+      <details><summary>How fresh and accurate is the data?</summary><div class="a">Contacts are re-checked continuously, and each profile shows its last-verified date. We share current accuracy figures on the demo. <!-- CONFIRM: add the published cadence and accuracy rate here --></div></details>
+      <details><summary>Can we control how many records we extract?</summary><div class="a">Yes. Set a quantity cap per list or campaign and extract only the profiles you select.</div></details>
+      <details><summary>Does it integrate with our CRM?</summary><div class="a">Download as CSV, sync to your CRM, or send lists straight to Nexuses AI Outreach and AI Caller. <!-- CONFIRM: list the supported CRMs --></div></details>
+      <details><summary>How do we get started?</summary><div class="a">Book a 30-minute demo and bring your ICP. We build a live list around it so you see real matches first.</div></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ───────── FOOTER ───────── -->
+<footer><div class="wrap">
+  <div class="fhead" id="cta">
+    <a class="fmark" href="#" aria-label="Nexuses"><span class="nlg nlg-hl" role="img" aria-label="Nexuses"></span></a>
+    <div class="fsrow">
+      <h2 class="h2">Start with a 30-minute conversation<br>about your growth goals.</h2>
+      <div class="fsw"><form class="fsignup" data-demo novalidate><input name="e" type="email" placeholder="What’s your work email?" required aria-label="Work email" autocomplete="email"><button class="btn btn-ink" type="submit">Book a demo <svg class="li ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M7 7h10v10" /> <path pathLength="1" d="M7 17 17 7" /></svg></button></form><p class="form-msg" role="status" aria-live="polite"></p></div>
+    </div>
+  </div>
+  <div class="fbody">
+    <div class="fcontact" id="contact">
+      <h5>Contact us</h5>
+      <div class="soc"><a href="https://www.facebook.com/nexuses/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l.5-3H14V8.75c0-.87.23-1.45 1.5-1.45H17V4.5C16.66 4.45 15.56 4.35 14.3 4.35 11.7 4.35 10 5.9 10 8.45V10.5H7.5v3H10V22h4z"/></svg></a><a href="https://www.instagram.com/nexusesin/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a><a href="https://x.com/nexusesofficial" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77zm-1.08 16.2h1.7L7.4 4.73H5.58z"/></svg></a><a href="https://www.linkedin.com/company/nexuses" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a></div>
+      <p>Your end-to-end growth partner — built as one team.</p>
+      <span class="status"><i></i>Taking new projects for Q4</span>
+    </div>
+    <div class="fmenus">
+    <div><h5>Solutions</h5><ul><li><a href="/#solutions">Strategy</a></li><li><a href="/#solutions">Brand & experience</a></li><li><a href="/#solutions">Product</a></li><li><a href="/#solutions">Revenue</a></li><li><a href="/#industries">Industries</a></li></ul></div>
+    <div><h5>Platform</h5><ul><li><a href="/#platform">Intent Data</a></li><li><a href="/#platform">AI Outreach</a></li><li><a href="/#platform">AI Caller</a></li><li><a href="/#platform">Events</a></li><li><a href="/#platform">Custom Agent</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="/#stories">Customers</a></li><li><a href="/#receipts">Proof</a></li><li><a href="/#faq">FAQ</a></li><li><a href="mailto:neeraj@nexuses.in">Careers</a></li><li><a href="/#contact">Contact</a></li><li><a href="/privacy-policy">Privacy policy</a></li><li><a href="/terms-of-service">Terms of service</a></li></ul></div>
+    <div class="off"><h5>Offices</h5><ul><li><b>Noida</b><span>107, D Block, Sector 2, Noida, 201301 (IN)</span></li><li><b>London</b><span>483 Green Lanes, London N13 4BS (UK)</span></li><li><b>Twin Cities</b><span>17082 Hanover Lane, Eden Prairie, MN 55347 (US)</span></li></ul></div>
+    </div>
+  </div>
+  <div class="fcert"><b>Built in India. Working worldwide.</b><div class="r"><span><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /> <path pathLength="1" d="m16 9-5.5 5.5L8 12" /></svg> Recognised under Startup India</span><span><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path pathLength="1" d="m9 12 2 2 4-4" /></svg> Privacy-first outreach</span><span><svg class="li" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle pathLength="1" cx="12" cy="12" r="10" /> <path pathLength="1" d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path pathLength="1" d="M2 12h20" /></svg> 4 countries</span></div>  </div>
+</div></footer>
