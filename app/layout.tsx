@@ -57,8 +57,9 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${jakarta.variable} ${host.variable} ${hanken.variable} ${baskervville.variable}`}
+      suppressHydrationWarning
     >
-      <body>{children}</body>
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }
