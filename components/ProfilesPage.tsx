@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { initProfilesPage } from "@/lib/profiles-init";
 
 type ProfilesPageProps = {
@@ -8,9 +8,20 @@ type ProfilesPageProps = {
 };
 
 export default function ProfilesPage({ html }: ProfilesPageProps) {
+  const rootRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
-    initProfilesPage();
+    const root = rootRef.current;
+    if (!root) return;
+    const cleanup = initProfilesPage(root);
+    return typeof cleanup === "function" ? cleanup : undefined;
   }, []);
 
-  return <div className="profiles-root" dangerouslySetInnerHTML={{ __html: html }} />;
+  return (
+    <div
+      ref={rootRef}
+      className="profiles-root"
+      dangerouslySetInnerHTML={{ __html: html }}
+    />
+  );
 }
